@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/button",
+  "version": "2.3.1",
+  "description": "Primary, secondary and quiet action buttons with loading states.",
+  "author": "Nora Feldt",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "button"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/text-field",
+  "version": "1.8.0",
+  "description": "Single-line text entry with label, hint and validation slots.",
+  "author": "Ibrahim Qadir",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "text-field"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/modal",
+  "version": "3.0.2",
+  "description": "Accessible dialog surface with focus trapping and stacked layers.",
+  "author": "Nora Feldt",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "modal"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
