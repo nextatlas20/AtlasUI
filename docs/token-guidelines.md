@@ -8,3 +8,8 @@ swapped at runtime.
 
 Semantic tokens use the `--atlas-<role>-<variant>` pattern, for example
 `--atlas-surface-raised` or `--atlas-text-muted`.
+
+## Deprecated aliases
+
+Legacy `--ui-*` aliases were removed in 2026.05. Any component still referencing
+them must migrate to the `--atlas-*` set before the next milestone.
