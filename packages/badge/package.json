@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/badge",
+  "version": "0.9.0",
+  "description": "Small status indicator for counts and unread markers.",
+  "author": "Priya Raman",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "badge"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

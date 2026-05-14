@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/chip",
+  "version": "1.1.0",
+  "description": "Compact label for filters, tags and active selections.",
+  "author": "Priya Raman",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "chip"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
