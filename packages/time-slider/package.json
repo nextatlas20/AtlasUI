@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/time-slider",
+  "version": "1.0.0",
+  "description": "Range selector for time-of-day windows.",
+  "author": "Tomas Vrba",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "time-slider"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

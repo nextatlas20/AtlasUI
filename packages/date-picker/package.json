@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/date-picker",
+  "version": "1.2.0",
+  "description": "Calendar popover for picking a single date or a range.",
+  "author": "Tomas Vrba",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "date-picker"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
