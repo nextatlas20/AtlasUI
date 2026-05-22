@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/tree-view",
+  "version": "1.0.0",
+  "description": "Collapsible tree for nested navigation structures.",
+  "author": "Aiko Tanaka",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "tree-view"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

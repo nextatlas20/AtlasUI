@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/data-grid",
+  "version": "1.4.2",
+  "description": "Virtualised table with column pinning and row selection.",
+  "author": "Aiko Tanaka",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "data-grid"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
