@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/toast-stack",
+  "version": "1.0.3",
+  "description": "Queue of transient notifications anchored to the viewport.",
+  "author": "Marco Bianchi",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "toast-stack"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

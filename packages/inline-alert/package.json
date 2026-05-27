@@ -1,0 +1,17 @@
+{
+  "name": "@atlas/inline-alert",
+  "version": "1.0.0",
+  "description": "Contextual message block with severity styling.",
+  "author": "Marco Bianchi",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "keywords": [
+    "atlas",
+    "ui",
+    "inline-alert"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
