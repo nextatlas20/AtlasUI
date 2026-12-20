@@ -1,0 +1,25 @@
+{
+  "milestone": "2026.06",
+  "components": [
+    {
+      "name": "chip",
+      "version": "1.1.0",
+      "maintainer": "Priya Raman"
+    },
+    {
+      "name": "data-grid",
+      "version": "1.4.2",
+      "maintainer": "Aiko Tanaka"
+    },
+    {
+      "name": "date-picker",
+      "version": "1.2.0",
+      "maintainer": "Tomas Vrba"
+    },
+    {
+      "name": "toast-stack",
+      "version": "1.0.3",
+      "maintainer": "Marco Bianchi"
+    }
+  ]
+}
